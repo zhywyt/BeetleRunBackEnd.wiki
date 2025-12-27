@@ -97,4 +97,5 @@ Warnning! This command will restart all of your docker service. Be carful!
 ```bash
 bash docker_proxy.sh http://<ip>:<port>
 ```
+>Tips: you can find the docker_proxy.sh file at page `docker proxy`.
 
