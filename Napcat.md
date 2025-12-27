@@ -1,0 +1,1 @@
+There is how to use [napcat](https://napneko.github.io/guide/napcat) as contact person of QQ robot.
